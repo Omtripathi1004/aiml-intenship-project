@@ -1,0 +1,36 @@
+Crop Name: Rice
+Crop Year: 2022
+Season: Kharif
+State: Uttar Pradesh
+Area: 1200
+Average Rainfall: 1100
+Fertilizer: 250
+Pesticide: 35
+
+
+Crop Name: Wheat
+Crop Year: 2021
+Season: Rabi
+State: Punjab
+Area: 900
+Average Rainfall: 450
+Fertilizer: 220
+Pesticide: 28
+
+Crop Name: Maize
+Crop Year: 2023
+Season: Kharif
+State: Karnataka
+Area: 700
+Average Rainfall: 850
+Fertilizer: 180
+Pesticide: 22
+
+Crop Name: Cotton
+Crop Year: 2020
+Season: Kharif
+State: Maharashtra
+Area: 1500
+Average Rainfall: 750
+Fertilizer: 300
+Pesticide: 45

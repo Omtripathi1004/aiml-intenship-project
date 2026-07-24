@@ -1,0 +1,101 @@
+Column,Crop name,Crop year,Season,State,Area,Average rainfall,Fertilizer use,Pesticide use,Yield
+1,Maize,2019,Rabi,Madhya Pradesh,153.47,885.6,286.7,18.7,7.78
+2,Soybean,2015,Zaid,Haryana,414.69,916.2,159.6,19.9,0.75
+3,Rice,2022,Rabi,Rajasthan,58.0,1242.2,237.9,14.9,6.52
+4,Barley,2019,Kharif,Rajasthan,308.01,1427.3,124.8,9.6,2.81
+5,Mustard,2017,Kharif,Gujarat,149.22,570.4,166.0,23.9,5.72
+6,Groundnut,2020,Zaid,Punjab,434.02,1277.8,37.8,4.1,1.52
+7,Rice,2021,Rabi,Uttar Pradesh,91.48,1701.0,240.9,12.0,2.99
+8,Millet,2016,Zaid,Karnataka,422.19,1362.4,126.8,20.3,2.23
+9,Sugarcane,2015,Kharif,Bihar,313.13,943.1,277.2,15.9,1.35
+10,Rice,2024,Kharif,Rajasthan,217.9,1553.2,104.1,20.5,1.47
+11,Sugarcane,2022,Kharif,Haryana,174.73,1061.9,87.9,21.1,1.18
+12,Rice,2024,Zaid,Gujarat,436.47,984.9,127.2,11.2,6.65
+13,Rice,2017,Kharif,Bihar,497.58,1817.6,213.6,11.4,2.23
+14,Wheat,2020,Rabi,Punjab,438.5,1338.4,125.3,12.2,1.91
+15,Groundnut,2019,Kharif,Maharashtra,153.57,527.7,274.6,5.1,0.62
+16,Wheat,2020,Rabi,Punjab,449.55,1914.5,72.9,13.8,2.66
+17,Wheat,2024,Rabi,Tamil Nadu,35.25,582.3,208.7,19.7,6.84
+18,Millet,2019,Zaid,Bihar,161.62,657.5,283.3,20.4,3.91
+19,Maize,2017,Kharif,Maharashtra,358.37,309.9,270.6,7.4,7.57
+20,Soybean,2019,Rabi,Punjab,164.94,1286.5,136.7,18.8,0.55
+21,Sugarcane,2024,Rabi,Bihar,385.26,588.9,232.9,15.8,7.68
+22,Rice,2020,Zaid,Gujarat,471.65,1409.5,192.0,7.2,2.39
+23,Millet,2023,Rabi,Karnataka,280.28,808.2,225.8,19.9,5.77
+24,Sugarcane,2021,Kharif,Tamil Nadu,87.44,931.5,196.2,6.4,3.24
+25,Soybean,2021,Rabi,Gujarat,189.2,973.7,286.9,8.6,2.42
+26,Groundnut,2020,Kharif,Madhya Pradesh,147.18,329.8,151.6,17.9,5.42
+27,Groundnut,2018,Zaid,Haryana,372.81,1609.8,287.6,23.4,5.04
+28,Sugarcane,2017,Zaid,Madhya Pradesh,87.14,1127.6,247.4,5.4,1.53
+29,Maize,2022,Kharif,Gujarat,362.01,1864.2,277.0,7.9,5.45
+30,Wheat,2020,Kharif,Haryana,212.02,1113.5,155.4,24.5,2.25
+31,Wheat,2017,Kharif,Maharashtra,385.26,794.5,89.2,8.6,4.51
+32,Maize,2017,Rabi,Gujarat,470.63,703.5,213.5,3.6,7.27
+33,Soybean,2020,Zaid,Uttar Pradesh,117.42,1815.7,51.7,16.4,5.36
+34,Barley,2022,Rabi,Madhya Pradesh,76.15,634.3,67.9,18.5,0.84
+35,Millet,2024,Zaid,Haryana,460.98,1091.0,153.2,3.1,2.45
+36,Rice,2016,Zaid,Haryana,114.77,1545.7,284.1,15.5,3.91
+37,Millet,2015,Zaid,Madhya Pradesh,444.35,413.3,107.0,16.0,5.44
+38,Millet,2015,Kharif,Maharashtra,29.2,1383.8,218.8,14.0,3.55
+39,Millet,2019,Zaid,Bihar,84.72,643.3,267.0,5.4,6.51
+40,Barley,2022,Kharif,Uttar Pradesh,484.91,353.5,111.3,3.7,7.56
+41,Cotton,2024,Rabi,Madhya Pradesh,188.23,1380.5,257.9,7.6,6.5
+42,Barley,2023,Zaid,Gujarat,70.88,1299.4,201.5,18.9,5.49
+43,Mustard,2019,Rabi,Rajasthan,136.72,711.7,166.2,6.3,0.71
+44,Sugarcane,2017,Zaid,Haryana,427.51,1073.0,106.9,20.9,2.55
+45,Soybean,2020,Kharif,Punjab,10.63,1352.2,125.4,10.5,2.51
+46,Wheat,2023,Zaid,Tamil Nadu,381.43,1260.3,130.3,14.9,0.8
+47,Barley,2021,Rabi,Maharashtra,356.22,1700.9,232.3,1.4,1.91
+48,Cotton,2015,Rabi,Rajasthan,302.7,1528.8,165.9,9.1,3.49
+49,Mustard,2020,Rabi,Maharashtra,357.35,1916.7,93.0,17.4,3.72
+50,Rice,2020,Rabi,Gujarat,237.51,832.6,24.1,17.0,5.72
+51,Groundnut,2018,Zaid,Punjab,427.67,1559.9,50.9,22.6,2.12
+52,Millet,2024,Zaid,Bihar,191.88,458.4,175.3,18.2,0.63
+53,Cotton,2015,Zaid,Haryana,434.94,1593.5,191.3,19.3,2.76
+54,Barley,2023,Rabi,Madhya Pradesh,485.49,701.1,23.2,5.1,7.81
+55,Cotton,2021,Rabi,Haryana,375.51,1704.0,214.0,2.3,3.77
+56,Barley,2023,Kharif,Gujarat,232.3,561.3,230.9,18.4,0.54
+57,Groundnut,2019,Rabi,Bihar,108.96,1239.1,229.4,8.4,4.34
+58,Soybean,2016,Zaid,Tamil Nadu,122.19,880.4,171.6,1.5,1.62
+59,Maize,2018,Kharif,Rajasthan,85.39,1914.6,70.0,5.3,7.77
+60,Millet,2015,Rabi,Haryana,188.53,677.3,128.0,11.4,0.69
+61,Cotton,2019,Zaid,Bihar,29.18,925.8,116.4,20.1,7.01
+62,Groundnut,2019,Rabi,Madhya Pradesh,30.45,1385.2,218.1,23.6,6.74
+63,Mustard,2017,Kharif,Tamil Nadu,395.6,1401.1,179.7,23.5,4.21
+64,Wheat,2023,Rabi,Haryana,233.35,562.0,153.8,4.0,7.69
+65,Soybean,2017,Kharif,Bihar,15.53,1546.8,269.8,19.9,0.68
+66,Rice,2019,Rabi,Maharashtra,451.79,933.7,228.5,4.4,5.92
+67,Millet,2017,Kharif,Punjab,72.88,815.2,203.3,10.0,3.15
+68,Barley,2017,Kharif,Punjab,116.41,1310.4,260.2,12.7,3.97
+69,Mustard,2024,Kharif,Uttar Pradesh,380.17,1956.7,109.3,11.6,1.1
+70,Rice,2018,Zaid,Maharashtra,369.54,934.0,300.0,21.9,2.83
+71,Maize,2018,Kharif,Karnataka,378.99,1336.9,69.8,9.8,1.38
+72,Groundnut,2016,Zaid,Karnataka,387.34,1035.8,45.8,6.4,2.91
+73,Barley,2017,Rabi,Uttar Pradesh,473.13,986.4,97.0,18.7,4.51
+74,Maize,2020,Kharif,Bihar,66.65,1721.3,142.0,1.2,0.58
+75,Soybean,2015,Zaid,Tamil Nadu,21.95,1459.6,164.9,13.8,0.83
+76,Cotton,2024,Kharif,Bihar,315.72,629.1,255.5,1.8,0.74
+77,Groundnut,2022,Zaid,Rajasthan,26.13,1930.8,237.8,4.5,4.62
+78,Rice,2015,Zaid,Maharashtra,240.24,1626.6,145.3,3.0,3.7
+79,Cotton,2020,Zaid,Gujarat,21.84,1360.0,221.0,1.9,6.14
+80,Sugarcane,2015,Rabi,Uttar Pradesh,87.55,1243.1,60.4,9.8,3.51
+81,Wheat,2021,Zaid,Madhya Pradesh,461.86,363.8,280.4,23.1,1.52
+82,Sugarcane,2017,Kharif,Uttar Pradesh,14.67,509.7,23.8,2.3,5.49
+83,Barley,2016,Kharif,Haryana,155.84,1353.9,72.6,13.2,2.23
+84,Millet,2016,Zaid,Gujarat,234.52,613.6,102.7,9.4,3.22
+85,Millet,2015,Rabi,Rajasthan,436.82,1085.4,105.2,10.5,2.18
+86,Cotton,2024,Kharif,Madhya Pradesh,18.06,1369.1,141.6,4.6,7.52
+87,Maize,2024,Rabi,Bihar,214.4,1558.7,77.5,17.5,1.82
+88,Sugarcane,2023,Kharif,Madhya Pradesh,29.24,1962.6,40.7,19.9,7.48
+89,Rice,2016,Rabi,Uttar Pradesh,468.58,389.7,262.9,12.4,7.69
+90,Mustard,2018,Kharif,Madhya Pradesh,162.3,654.7,192.8,17.0,3.75
+91,Mustard,2019,Rabi,Karnataka,25.84,1500.5,82.8,22.6,3.33
+92,Wheat,2016,Kharif,Karnataka,146.14,1167.5,83.9,8.8,2.29
+93,Cotton,2015,Kharif,Maharashtra,146.03,1381.3,157.8,19.2,2.44
+94,Barley,2024,Zaid,Tamil Nadu,16.17,1992.7,227.4,1.9,2.19
+95,Soybean,2022,Rabi,Gujarat,498.27,732.3,124.6,4.8,0.58
+96,Maize,2020,Kharif,Tamil Nadu,61.25,429.7,181.6,8.0,3.74
+97,Sugarcane,2017,Kharif,Haryana,92.54,1703.9,99.6,12.9,7.65
+98,Wheat,2018,Kharif,Bihar,473.15,615.9,190.4,5.7,7.21
+99,Millet,2020,Rabi,Tamil Nadu,335.39,1873.4,22.1,5.0,4.01
+100,Cotton,2024,Kharif,Maharashtra,160.07,351.5,75.9,1.6,6.49
